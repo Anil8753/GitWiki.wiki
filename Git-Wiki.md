@@ -13,3 +13,4 @@ Welcome to the GitWiki wiki!
 * [11. Temporary Work (Stash)](https://github.com/Anil8753/GitWiki/wiki/11.-Temporary-Work-(Stash))
 * [12. Reset (Recovery Tool)](https://github.com/Anil8753/GitWiki/wiki/12.-Reset-(Recovery-Tool))
 * [13. Clean Up Branches](https://github.com/Anil8753/GitWiki/wiki/13.-Clean-Up-Branches)
+* [14. End‐to‐End Example](https://github.com/Anil8753/GitWiki/wiki/14.-End%E2%80%90to%E2%80%90End-Example)
